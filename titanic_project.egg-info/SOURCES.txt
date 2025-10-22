@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+setup.py
+titanic/__init__.py
+titanic_project.egg-info/PKG-INFO
+titanic_project.egg-info/SOURCES.txt
+titanic_project.egg-info/dependency_links.txt
+titanic_project.egg-info/top_level.txt
